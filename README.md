@@ -17,7 +17,7 @@ No frameworks, no monthly fees, no external services required — just PHP, MySQ
 - **Selling by the metre** — for fabric, rugs or anything cut to size
 - **Categories**, subcategories and a smart search
 - **Orders, payments and PDF invoices**, confirmation e-mails and shipping labels
-- **Payments** via your own Mollie or Stripe account (iDEAL, cards and more)
+- **Payments** via your own Mollie account (iDEAL, cards and more) — Stripe coming soon
 - **VAT rules per country**, discount codes and return requests
 - **Four shop languages** — English, Dutch, German and French, each with its own clean URLs
 - **Your own look** — colour schemes, logo and header photo
@@ -38,7 +38,7 @@ No frameworks, no monthly fees, no external services required — just PHP, MySQ
 
 Cloverfield Webshop 2.0 is commercial software: **€ 89, one-time**. You get the full PHP source code, unlimited shops for yourself and your clients, and free updates within version 2.
 
-👉 [Buy Cloverfield Webshop](https://designbox.nl/shop/kopen.php?lang=en)
+[Buy Cloverfield Webshop](https://designbox.nl/shop/kopen.php?lang=en)
 
 This repository does not contain the source code. It is the place to follow releases and to report bugs or suggest features.
 
@@ -55,4 +55,4 @@ Version 1 is **no longer maintained and should not be used**: it does not meet c
 
 ### 2.0 — Evo (November 2026)
 
-Complete rewrite: new admin, new storefront design, browser installer, Stripe next to Mollie, VAT per country, signed one-click updates and a full security overhaul.
+Complete rewrite: new admin, new storefront design, browser installer, Mollie payments (Stripe coming soon), VAT per country, signed one-click updates and a full security overhaul.
